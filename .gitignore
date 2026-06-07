@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 环境变量（包含API密钥等敏感信息）
+.env
+
+# 数据文件（患者隐私数据，严禁上传）
+data/raw/*.xlsx
+data/raw/*.csv
+data/raw/*.xls
+data/processed/*.xlsx
+data/processed/*.csv
+data/processed/*.xls
+data/output/*.xlsx
+data/output/*.csv
+data/output/*.xls
+
+# 日志文件
+logs/*.log
+logs/**/*.log
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+~$*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

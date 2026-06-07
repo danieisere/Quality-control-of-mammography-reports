@@ -1,0 +1,53 @@
+# 评估指标配置
+evaluation:
+  # 语义相似度权重（满分20分）
+  semantic_similarity:
+    weight: 20
+    model: "paraphrase-multilingual-MiniLM-L12-v2"
+  
+  # BI-RADS分类匹配权重（满分30分）
+  birads_matching:
+    weight: 30
+    benign_categories: ["1", "2", "3"]
+    malignant_categories: ["4a", "4b", "4c", "5", "6"]
+    full_match_score: 1.0
+    benign_group_score: 0.7
+    malignant_group_score: 0.8
+    mismatch_score: 0.2
+  
+  # 关键征象匹配权重（满分25分）
+  key_signs_matching:
+    weight: 25
+    signs_vocabulary:
+      - "肿块"
+      - "结节"
+      - "钙化"
+      - "结构扭曲"
+      - "不对称致密"
+      - "淋巴结"
+      - "分叶"
+      - "毛刺"
+  
+  # 位置/大小匹配权重（满分15分）
+  location_size_matching:
+    weight: 15
+    size_tolerance: 0.5  # cm，允许的误差范围
+    max_compare_count: 3  # 最多比较前N个尺寸
+  
+  # 术语规范性权重（满分10分）
+  terminology_standardization:
+    weight: 10
+    standard_terms:
+      - "集群分布"
+      - "细小多形性"
+      - "粗大钙化"
+      - "边缘模糊"
+      - "边缘遮蔽"
+      - "晕征"
+      - "星芒状"
+
+# 一致性等级阈值
+consistency_levels:
+  consistent: 85      # >= 85分：一致
+  basically_consistent: 60  # >= 60分：基本一致
+  inconsistent: 0     # < 60分：不一致
