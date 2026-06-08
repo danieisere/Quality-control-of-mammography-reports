@@ -270,8 +270,6 @@ pytest tests/test_evaluator.py
 
 - ✅ Prompt管理器（加载、格式化、参数获取）
 - ✅ 评估引擎（BI-RADS提取、分类比较、一致性评估）
-- 🔄 API客户端（待补充）
-- 🔄 报告处理器（待补充）
 
 ### 编写新测试
 
