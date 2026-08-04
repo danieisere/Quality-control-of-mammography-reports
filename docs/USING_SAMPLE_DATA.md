@@ -201,4 +201,3 @@ python scripts/generate_sample_data.py
 python scripts/generate_sample_data.py && python main.py
 ```
 
-祝你使用愉快！🎉
